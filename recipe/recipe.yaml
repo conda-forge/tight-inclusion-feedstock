@@ -1,5 +1,5 @@
 context:
-  version: "1.1.0"
+  version: "1.1.1"
 
 package:
   name: tight-inclusion
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Continuous-Collision-Detection/Tight-Inclusion/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: a8c4b1ec9af1d5bfe218cc336263d8dcc1f701f60ce0fb367d602e59cb192d36
+  sha256: 86f6372f15fc70de0b07803648ab73c5ceb11667e5a8891537c12143eeabcf94
 
   patches:
     - patches/0001-Export-target-install-header-in-right-dir-still-need.patch
